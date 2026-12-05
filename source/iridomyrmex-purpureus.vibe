@@ -1,0 +1,218 @@
+// Iridomyrmex purpureus (Australian Meat Ant) (iridomyrmex-purpureus) — Contiguous Grounded 1:1 SI Zoological Embodiment
+requires [capability("capability.invoke")];
+
+let m_gaster_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.00192,-0.00406],[0.00022,0.00197,-0.00408],[0.00039,0.00210,-0.00411],[0.00049,0.00229,-0.00417],[0.00049,0.00251,-0.00423],[0.00039,0.00270,-0.00429],[0.00022,0.00283,-0.00432],[0.00000,0.00288,-0.00434],[-0.00022,0.00283,-0.00432],[-0.00039,0.00270,-0.00429],[-0.00049,0.00251,-0.00423],[-0.00049,0.00229,-0.00417],[-0.00039,0.00210,-0.00411],[-0.00022,0.00197,-0.00408]],[[0.00000,0.00140,-0.00271],[0.00056,0.00154,-0.00272],[0.00102,0.00193,-0.00274],[0.00127,0.00249,-0.00278],[0.00127,0.00311,-0.00282],[0.00102,0.00367,-0.00286],[0.00056,0.00406,-0.00288],[0.00000,0.00420,-0.00289],[-0.00056,0.00406,-0.00288],[-0.00102,0.00367,-0.00286],[-0.00127,0.00311,-0.00282],[-0.00127,0.00249,-0.00278],[-0.00102,0.00193,-0.00274],[-0.00056,0.00154,-0.00272]],[[0.00000,0.00191,-0.00129],[0.00030,0.00197,-0.00128],[0.00055,0.00217,-0.00125],[0.00068,0.00245,-0.00122],[0.00068,0.00275,-0.00118],[0.00055,0.00303,-0.00115],[0.00030,0.00323,-0.00112],[0.00000,0.00329,-0.00111],[-0.00030,0.00323,-0.00112],[-0.00055,0.00303,-0.00115],[-0.00068,0.00275,-0.00118],[-0.00068,0.00245,-0.00122],[-0.00055,0.00217,-0.00125],[-0.00030,0.00197,-0.00128]]],interpolation:"cubic",samples:2,caps:true});
+let m_petiole_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.00225,-0.00105],[0.00021,0.00230,-0.00110],[0.00033,0.00242,-0.00122],[0.00033,0.00258,-0.00138],[0.00021,0.00270,-0.00150],[0.00000,0.00275,-0.00155],[-0.00021,0.00270,-0.00150],[-0.00033,0.00258,-0.00138],[-0.00033,0.00242,-0.00122],[-0.00021,0.00230,-0.00110]],[[0.00000,0.00255,-0.00076],[0.00021,0.00264,-0.00076],[0.00033,0.00286,-0.00079],[0.00033,0.00314,-0.00081],[0.00021,0.00336,-0.00084],[0.00000,0.00345,-0.00084],[-0.00021,0.00336,-0.00084],[-0.00033,0.00314,-0.00081],[-0.00033,0.00286,-0.00079],[-0.00021,0.00264,-0.00076]],[[0.00000,0.00233,-0.00052],[0.00021,0.00238,-0.00048],[0.00033,0.00252,-0.00037],[0.00033,0.00268,-0.00023],[0.00021,0.00282,-0.00012],[0.00000,0.00287,-0.00008],[-0.00021,0.00282,-0.00012],[-0.00033,0.00268,-0.00023],[-0.00033,0.00252,-0.00037],[-0.00021,0.00238,-0.00048]]],interpolation:"cubic",samples:2,caps:true});
+let m_mesosoma_3 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.00208,-0.00023],[0.00022,0.00213,-0.00024],[0.00039,0.00227,-0.00029],[0.00049,0.00248,-0.00036],[0.00049,0.00272,-0.00044],[0.00039,0.00293,-0.00051],[0.00022,0.00307,-0.00056],[0.00000,0.00312,-0.00057],[-0.00022,0.00307,-0.00056],[-0.00039,0.00293,-0.00051],[-0.00049,0.00272,-0.00044],[-0.00049,0.00248,-0.00036],[-0.00039,0.00227,-0.00029],[-0.00022,0.00213,-0.00024]],[[0.00000,0.00218,0.00101],[0.00031,0.00226,0.00099],[0.00056,0.00249,0.00093],[0.00070,0.00282,0.00085],[0.00070,0.00318,0.00075],[0.00056,0.00351,0.00067],[0.00031,0.00374,0.00061],[0.00000,0.00382,0.00059],[-0.00031,0.00374,0.00061],[-0.00056,0.00351,0.00067],[-0.00070,0.00318,0.00075],[-0.00070,0.00282,0.00085],[-0.00056,0.00249,0.00093],[-0.00031,0.00226,0.00099]],[[0.00000,0.00230,0.00196],[0.00035,0.00239,0.00196],[0.00063,0.00264,0.00197],[0.00078,0.00300,0.00199],[0.00078,0.00340,0.00201],[0.00063,0.00376,0.00203],[0.00035,0.00401,0.00204],[0.00000,0.00410,0.00204],[-0.00035,0.00401,0.00204],[-0.00063,0.00376,0.00203],[-0.00078,0.00340,0.00201],[-0.00078,0.00300,0.00199],[-0.00063,0.00264,0.00197],[-0.00035,0.00239,0.00196]],[[0.00000,0.00243,0.00262],[0.00021,0.00248,0.00264],[0.00038,0.00261,0.00269],[0.00047,0.00280,0.00276],[0.00047,0.00300,0.00284],[0.00038,0.00319,0.00291],[0.00021,0.00332,0.00296],[0.00000,0.00337,0.00298],[-0.00021,0.00332,0.00296],[-0.00038,0.00319,0.00291],[-0.00047,0.00300,0.00284],[-0.00047,0.00280,0.00276],[-0.00038,0.00261,0.00269],[-0.00021,0.00248,0.00264]]],interpolation:"cubic",samples:2,caps:true});
+let m_head_4 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.00246,0.00282],[0.00024,0.00252,0.00281],[0.00043,0.00267,0.00277],[0.00054,0.00288,0.00273],[0.00054,0.00312,0.00267],[0.00043,0.00333,0.00263],[0.00024,0.00348,0.00259],[0.00000,0.00354,0.00258],[-0.00024,0.00348,0.00259],[-0.00043,0.00333,0.00263],[-0.00054,0.00312,0.00267],[-0.00054,0.00288,0.00273],[-0.00043,0.00267,0.00277],[-0.00024,0.00252,0.00281]],[[0.00000,0.00226,0.00350],[0.00043,0.00235,0.00351],[0.00077,0.00261,0.00353],[0.00096,0.00299,0.00358],[0.00096,0.00341,0.00362],[0.00077,0.00379,0.00367],[0.00043,0.00405,0.00369],[0.00000,0.00414,0.00370],[-0.00043,0.00405,0.00369],[-0.00077,0.00379,0.00367],[-0.00096,0.00341,0.00362],[-0.00096,0.00299,0.00358],[-0.00077,0.00261,0.00353],[-0.00043,0.00235,0.00351]],[[0.00000,0.00230,0.00428],[0.00027,0.00235,0.00430],[0.00048,0.00249,0.00436],[0.00060,0.00269,0.00445],[0.00060,0.00291,0.00455],[0.00048,0.00311,0.00464],[0.00027,0.00325,0.00470],[0.00000,0.00330,0.00472],[-0.00027,0.00325,0.00470],[-0.00048,0.00311,0.00464],[-0.00060,0.00291,0.00455],[-0.00060,0.00269,0.00445],[-0.00048,0.00249,0.00436],[-0.00027,0.00235,0.00430]]],interpolation:"cubic",samples:2,caps:true});
+let m_mand_left_5 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.00045,0.00239,0.00434],[-0.00031,0.00247,0.00430],[-0.00025,0.00262,0.00431],[-0.00031,0.00277,0.00438],[-0.00045,0.00281,0.00446],[-0.00059,0.00273,0.00450],[-0.00065,0.00258,0.00449],[-0.00059,0.00243,0.00442]],[[-0.00012,0.00221,0.00505],[0.00001,0.00228,0.00501],[0.00006,0.00242,0.00502],[0.00001,0.00255,0.00508],[-0.00012,0.00259,0.00515],[-0.00025,0.00252,0.00519],[-0.00030,0.00238,0.00518],[-0.00025,0.00225,0.00512]]],interpolation:"linear",samples:2,caps:true});
+let m_ant_left_6 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.00035,0.00326,0.00434],[-0.00024,0.00336,0.00436],[-0.00019,0.00348,0.00428],[-0.00024,0.00356,0.00416],[-0.00035,0.00354,0.00406],[-0.00046,0.00344,0.00404],[-0.00051,0.00332,0.00412],[-0.00046,0.00324,0.00424]],[[-0.00140,0.00420,0.00522],[-0.00128,0.00427,0.00529],[-0.00124,0.00441,0.00531],[-0.00128,0.00455,0.00527],[-0.00140,0.00460,0.00518],[-0.00152,0.00453,0.00511],[-0.00156,0.00439,0.00509],[-0.00152,0.00425,0.00513]],[[-0.00190,0.00343,0.00629],[-0.00177,0.00346,0.00636],[-0.00171,0.00356,0.00645],[-0.00177,0.00369,0.00652],[-0.00190,0.00377,0.00651],[-0.00203,0.00374,0.00644],[-0.00209,0.00364,0.00635],[-0.00203,0.00351,0.00628]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_left_0_7 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.00055,0.00236,0.00224],[-0.00047,0.00248,0.00228],[-0.00043,0.00261,0.00221],[-0.00047,0.00268,0.00208],[-0.00055,0.00264,0.00196],[-0.00063,0.00252,0.00192],[-0.00067,0.00239,0.00199],[-0.00063,0.00232,0.00212]],[[-0.00210,0.00315,0.00276],[-0.00201,0.00312,0.00288],[-0.00197,0.00320,0.00301],[-0.00201,0.00333,0.00308],[-0.00210,0.00345,0.00304],[-0.00219,0.00348,0.00292],[-0.00223,0.00340,0.00279],[-0.00219,0.00327,0.00272]],[[-0.00280,0.00114,0.00331],[-0.00267,0.00111,0.00338],[-0.00261,0.00114,0.00352],[-0.00267,0.00120,0.00365],[-0.00280,0.00126,0.00369],[-0.00293,0.00129,0.00362],[-0.00299,0.00126,0.00348],[-0.00293,0.00120,0.00335]],[[-0.00330,0.00005,0.00371],[-0.00317,0.00002,0.00379],[-0.00312,0.00005,0.00393],[-0.00317,0.00012,0.00405],[-0.00330,0.00019,0.00409],[-0.00343,0.00022,0.00401],[-0.00348,0.00019,0.00387],[-0.00343,0.00012,0.00375]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_left_1_8 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.00064,0.00232,0.00090],[-0.00061,0.00237,0.00104],[-0.00055,0.00250,0.00110],[-0.00049,0.00263,0.00104],[-0.00046,0.00268,0.00090],[-0.00049,0.00263,0.00076],[-0.00055,0.00250,0.00070],[-0.00061,0.00237,0.00076]],[[-0.00210,0.00330,0.00070],[-0.00203,0.00318,0.00076],[-0.00200,0.00313,0.00090],[-0.00203,0.00318,0.00104],[-0.00210,0.00330,0.00110],[-0.00217,0.00342,0.00104],[-0.00220,0.00347,0.00090],[-0.00217,0.00342,0.00076]],[[-0.00280,0.00120,0.00070],[-0.00267,0.00115,0.00076],[-0.00261,0.00113,0.00090],[-0.00267,0.00115,0.00104],[-0.00280,0.00120,0.00110],[-0.00293,0.00125,0.00104],[-0.00299,0.00127,0.00090],[-0.00293,0.00125,0.00076]],[[-0.00330,0.00012,0.00070],[-0.00317,0.00006,0.00076],[-0.00312,0.00004,0.00090],[-0.00317,0.00006,0.00104],[-0.00330,0.00012,0.00110],[-0.00343,0.00018,0.00104],[-0.00348,0.00020,0.00090],[-0.00343,0.00018,0.00076]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_left_2_9 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-0.00055,0.00264,-0.00006],[-0.00047,0.00268,-0.00018],[-0.00043,0.00261,-0.00031],[-0.00047,0.00248,-0.00038],[-0.00055,0.00236,-0.00034],[-0.00063,0.00232,-0.00022],[-0.00067,0.00239,-0.00009],[-0.00063,0.00252,-0.00002]],[[-0.00210,0.00345,-0.00114],[-0.00201,0.00333,-0.00118],[-0.00197,0.00320,-0.00111],[-0.00201,0.00312,-0.00098],[-0.00210,0.00315,-0.00086],[-0.00219,0.00327,-0.00082],[-0.00223,0.00340,-0.00089],[-0.00219,0.00348,-0.00102]],[[-0.00280,0.00126,-0.00179],[-0.00267,0.00120,-0.00175],[-0.00261,0.00114,-0.00162],[-0.00267,0.00111,-0.00148],[-0.00280,0.00114,-0.00141],[-0.00293,0.00120,-0.00145],[-0.00299,0.00126,-0.00158],[-0.00293,0.00129,-0.00172]],[[-0.00330,0.00019,-0.00219],[-0.00317,0.00012,-0.00215],[-0.00312,0.00005,-0.00203],[-0.00317,0.00002,-0.00189],[-0.00330,0.00005,-0.00181],[-0.00343,0.00012,-0.00185],[-0.00348,0.00019,-0.00197],[-0.00343,0.00022,-0.00211]]],interpolation:"cubic",samples:2,caps:true});
+let m_mand_right_10 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00045,0.00239,0.00434],[0.00059,0.00243,0.00442],[0.00065,0.00258,0.00449],[0.00059,0.00273,0.00450],[0.00045,0.00281,0.00446],[0.00031,0.00277,0.00438],[0.00025,0.00262,0.00431],[0.00031,0.00247,0.00430]],[[0.00012,0.00221,0.00505],[0.00025,0.00225,0.00512],[0.00030,0.00238,0.00518],[0.00025,0.00252,0.00519],[0.00012,0.00259,0.00515],[-0.00001,0.00255,0.00508],[-0.00006,0.00242,0.00502],[-0.00001,0.00228,0.00501]]],interpolation:"linear",samples:2,caps:true});
+let m_ant_right_11 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00035,0.00326,0.00434],[0.00046,0.00324,0.00424],[0.00051,0.00332,0.00412],[0.00046,0.00344,0.00404],[0.00035,0.00354,0.00406],[0.00024,0.00356,0.00416],[0.00019,0.00348,0.00428],[0.00024,0.00336,0.00436]],[[0.00140,0.00420,0.00522],[0.00152,0.00425,0.00513],[0.00156,0.00439,0.00509],[0.00152,0.00453,0.00511],[0.00140,0.00460,0.00518],[0.00128,0.00455,0.00527],[0.00124,0.00441,0.00531],[0.00128,0.00427,0.00529]],[[0.00190,0.00343,0.00629],[0.00203,0.00351,0.00628],[0.00209,0.00364,0.00635],[0.00203,0.00374,0.00644],[0.00190,0.00377,0.00651],[0.00177,0.00369,0.00652],[0.00171,0.00356,0.00645],[0.00177,0.00346,0.00636]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_right_0_12 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00055,0.00236,0.00224],[0.00063,0.00232,0.00212],[0.00067,0.00239,0.00199],[0.00063,0.00252,0.00192],[0.00055,0.00264,0.00196],[0.00047,0.00268,0.00208],[0.00043,0.00261,0.00221],[0.00047,0.00248,0.00228]],[[0.00210,0.00315,0.00276],[0.00219,0.00327,0.00272],[0.00223,0.00340,0.00279],[0.00219,0.00348,0.00292],[0.00210,0.00345,0.00304],[0.00201,0.00333,0.00308],[0.00197,0.00320,0.00301],[0.00201,0.00312,0.00288]],[[0.00280,0.00114,0.00331],[0.00293,0.00120,0.00335],[0.00299,0.00126,0.00348],[0.00293,0.00129,0.00362],[0.00280,0.00126,0.00369],[0.00267,0.00120,0.00365],[0.00261,0.00114,0.00352],[0.00267,0.00111,0.00338]],[[0.00330,0.00005,0.00371],[0.00343,0.00012,0.00375],[0.00348,0.00019,0.00387],[0.00343,0.00022,0.00401],[0.00330,0.00019,0.00409],[0.00317,0.00012,0.00405],[0.00312,0.00005,0.00393],[0.00317,0.00002,0.00379]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_right_1_13 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00046,0.00268,0.00090],[0.00049,0.00263,0.00104],[0.00055,0.00250,0.00110],[0.00061,0.00237,0.00104],[0.00064,0.00232,0.00090],[0.00061,0.00237,0.00076],[0.00055,0.00250,0.00070],[0.00049,0.00263,0.00076]],[[0.00210,0.00330,0.00070],[0.00217,0.00342,0.00076],[0.00220,0.00347,0.00090],[0.00217,0.00342,0.00104],[0.00210,0.00330,0.00110],[0.00203,0.00318,0.00104],[0.00200,0.00313,0.00090],[0.00203,0.00318,0.00076]],[[0.00280,0.00120,0.00070],[0.00293,0.00125,0.00076],[0.00299,0.00127,0.00090],[0.00293,0.00125,0.00104],[0.00280,0.00120,0.00110],[0.00267,0.00115,0.00104],[0.00261,0.00113,0.00090],[0.00267,0.00115,0.00076]],[[0.00330,0.00012,0.00070],[0.00343,0.00018,0.00076],[0.00348,0.00020,0.00090],[0.00343,0.00018,0.00104],[0.00330,0.00012,0.00110],[0.00317,0.00006,0.00104],[0.00312,0.00004,0.00090],[0.00317,0.00006,0.00076]]],interpolation:"cubic",samples:2,caps:true});
+let m_leg_right_2_14 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00055,0.00264,-0.00006],[0.00063,0.00252,-0.00002],[0.00067,0.00239,-0.00009],[0.00063,0.00232,-0.00022],[0.00055,0.00236,-0.00034],[0.00047,0.00248,-0.00038],[0.00043,0.00261,-0.00031],[0.00047,0.00268,-0.00018]],[[0.00210,0.00345,-0.00114],[0.00219,0.00348,-0.00102],[0.00223,0.00340,-0.00089],[0.00219,0.00327,-0.00082],[0.00210,0.00315,-0.00086],[0.00201,0.00312,-0.00098],[0.00197,0.00320,-0.00111],[0.00201,0.00333,-0.00118]],[[0.00280,0.00126,-0.00179],[0.00293,0.00129,-0.00172],[0.00299,0.00126,-0.00158],[0.00293,0.00120,-0.00145],[0.00280,0.00114,-0.00141],[0.00267,0.00111,-0.00148],[0.00261,0.00114,-0.00162],[0.00267,0.00120,-0.00175]],[[0.00330,0.00019,-0.00219],[0.00343,0.00022,-0.00211],[0.00348,0.00019,-0.00197],[0.00343,0.00012,-0.00185],[0.00330,0.00005,-0.00181],[0.00317,0.00002,-0.00189],[0.00312,0.00005,-0.00203],[0.00317,0.00012,-0.00215]]],interpolation:"cubic",samples:2,caps:true});
+let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {title:"Iridomyrmex purpureus (Australian Meat Ant)",parts:[{key:"iridescent_gaster",mesh:m_gaster_1,semantic_id:"UBERON:0000916#iridescent_gaster",color:[0.14000,0.16000,0.30000,1.00000],roughness:0.24,metallic:0.0,shading:"smooth"},{key:"nodal_petiole",parent:"iridescent_gaster",mesh:m_petiole_2,semantic_id:"UBERON:0002100#nodal_petiole",color:[0.54000,0.20000,0.14000,1.00000],roughness:0.34,metallic:0.0,shading:"smooth"},{key:"rufous_mesosoma_alitrunk",parent:"nodal_petiole",mesh:m_mesosoma_3,semantic_id:"UBERON:0000915#rufous_mesosoma_alitrunk",color:[0.64000,0.22000,0.14000,1.00000],roughness:0.34,metallic:0.0,shading:"smooth"},{key:"prognathous_head_capsule",parent:"rufous_mesosoma_alitrunk",mesh:m_head_4,semantic_id:"UBERON:0000033#prognathous_head_capsule",color:[0.68000,0.24000,0.15000,1.00000],roughness:0.32,metallic:0.0,shading:"smooth"},{key:"serrated_mandible_left",parent:"prognathous_head_capsule",mesh:m_mand_left_5,semantic_id:"UBERON:0001684#serrated_mandible_left",color:[0.32000,0.10000,0.08000,1.00000],roughness:0.28,metallic:0.0,shading:"smooth"},{key:"geniculate_antenna_left",parent:"prognathous_head_capsule",mesh:m_ant_left_6,semantic_id:"UBERON:0000972#geniculate_antenna_left",color:[0.46000,0.18000,0.12000,1.00000],roughness:0.36,metallic:0.0,shading:"smooth"},{key:"leg_left_0",parent:"rufous_mesosoma_alitrunk",mesh:m_leg_left_0_7,semantic_id:"UBERON:0002101#leg_left_0",color:[0.44000,0.16000,0.12000,1.00000],roughness:0.38,metallic:0.0,shading:"smooth"},{key:"leg_left_1",parent:"rufous_mesosoma_alitrunk",mesh:m_leg_left_1_8,semantic_id:"UBERON:0002101#leg_left_1",color:[0.44000,0.16000,0.12000,1.00000],roughness:0.38,metallic:0.0,shading:"smooth"},{key:"leg_left_2",parent:"rufous_mesosoma_alitrunk",mesh:m_leg_left_2_9,semantic_id:"UBERON:0002101#leg_left_2",color:[0.44000,0.16000,0.12000,1.00000],roughness:0.38,metallic:0.0,shading:"smooth"},{key:"serrated_mandible_right",parent:"prognathous_head_capsule",mesh:m_mand_right_10,semantic_id:"UBERON:0001684#serrated_mandible_right",color:[0.32000,0.10000,0.08000,1.00000],roughness:0.28,metallic:0.0,shading:"smooth"},{key:"geniculate_antenna_right",parent:"prognathous_head_capsule",mesh:m_ant_right_11,semantic_id:"UBERON:0000972#geniculate_antenna_right",color:[0.46000,0.18000,0.12000,1.00000],roughness:0.36,metallic:0.0,shading:"smooth"},{key:"leg_right_0",parent:"rufous_mesosoma_alitrunk",mesh:m_leg_right_0_12,semantic_id:"UBERON:0002101#leg_right_0",color:[0.44000,0.16000,0.12000,1.00000],roughness:0.38,metallic:0.0,shading:"smooth"},{key:"leg_right_1",parent:"rufous_mesosoma_alitrunk",mesh:m_leg_right_1_13,semantic_id:"UBERON:0002101#leg_right_1",color:[0.44000,0.16000,0.12000,1.00000],roughness:0.38,metallic:0.0,shading:"smooth"},{key:"leg_right_2",parent:"rufous_mesosoma_alitrunk",mesh:m_leg_right_2_14,semantic_id:"UBERON:0002101#leg_right_2",color:[0.44000,0.16000,0.12000,1.00000],roughness:0.38,metallic:0.0,shading:"smooth"}]});
+
+let call_t1 = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 210.0, sample_rate: 48000, frames: 24000, amplitude: 0.44 });
+let call_f1 = capability.invoke("hypermedia.acoustics.filter_biquad", { audio: call_t1, mode: "bandpass", cutoff_hz: 241.5, q: 1.4, gain_db: 1.0 });
+let call_t2 = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 520.0, sample_rate: 48000, frames: 24000, amplitude: 0.30 });
+let call_f2 = capability.invoke("hypermedia.acoustics.filter_biquad", { audio: call_t2, mode: "bandpass", cutoff_hz: 572.0, q: 1.6, gain_db: 0.5 });
+let call_mix = capability.invoke("hypermedia.acoustics.mix_tracks", {
+    tracks: [
+        { audio: call_f1, gain: 0.88, offset_seconds: 0.0, fade_in_seconds: 0.03, fade_out_seconds: 0.16 },
+        { audio: call_f2, gain: 0.72, offset_seconds: 0.05, fade_in_seconds: 0.04, fade_out_seconds: 0.18 }
+    ],
+    master_gain: 0.90
+});
+let fauna_call_qac = capability.invoke("hypermedia.acoustics.encode_aac", {
+    audio: call_mix, bitrate: 96000, format: "qac",
+    species_id: "urn:qualia:taxon:iridomyrmex_purpureus", cue_profile: "acoustic_pcm_stft_hoa_modal_v1"
+});
+
+let frame_mesh = capability.invoke("hypermedia.manifold.simplify", {
+    mesh: assembly.mesh, mode: "decimate", target_triangles: 4800, max_error: 7.5e-05
+});
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", {
+    mesh: frame_mesh, iterations: 4
+});
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", {
+    mesh: frame_mesh, uvs: unwrapped.uvs
+});
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 75708, tint: [0.580, 0.200, 0.140], contrast: 0.28, relief: 0.004,
+    bands: [28, 4], band_strength: 0.34, roughness: 0.32, metallic: 0.0
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [0.580, 0.200, 0.140],
+    roughness: 0.32, metallic: 0.0, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh,
+    source_10d: unwrapped.container_10d,
+    tangents: mikkt.tangents,
+    bsdf_graph: bsdf.bsdf_json,
+    colour_map: surface_pbr_set.colour,
+    normal_map: surface_pbr_set.normal,
+    orm_map: surface_pbr_set.orm,
+    albedo: surface_maps.colour,
+    entity_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus",
+    topology: true,
+    spatial_index: true
+});
+
+// Zoological Axial + Appendicular SKL2 Biomechanical Rig
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_pelvis_root", swing_twist_rad: [0.45, 0.45, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.002, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_thoracic_spine", parent: 0, swing_twist_rad: [0.35, 0.35, -0.25, 0.25], solver_regime: 0, bone_length_m: 0.00252, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 242 },
+        { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_cervical_neck", parent: 1, swing_twist_rad: [0.65, 0.65, -0.50, 0.50], solver_regime: 0, bone_length_m: 0.002, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_cranium_jaw", parent: 2, swing_twist_rad: [0.55, 0.55, -0.45, 0.45], solver_regime: 0, bone_length_m: 0.002, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 240 },
+        { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_appendage_left", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.00225, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_appendage_right", parent: 0, swing_twist_rad: [0.85, 0.65, -0.35, 0.35], solver_regime: 0, bone_length_m: 0.00225, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 238 },
+        { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_caudal_tail", parent: 0, swing_twist_rad: [0.55, 0.55, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.00216, segment_mass_kg: 0.001, epistemic_tier: 1, confidence_q8: 235 }
+    ]
+});
+
+let rig_binds = [
+    { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_pelvis_root", world_position_m: [0.0, 0.00225, -0.00108], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_thoracic_spine", world_position_m: [0.0, 0.0026, 0.0009], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_cervical_neck", world_position_m: [0.0, 0.0034, 0.00216], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_cranium_jaw", world_position_m: [0.0, 0.004, 0.00306], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_appendage_left", world_position_m: [-0.0021, 0.00075, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_appendage_right", world_position_m: [0.0021, 0.00075, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_caudal_tail", world_position_m: [0.0, 0.00175, -0.00315], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+];
+
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 0.05, actor_group_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus"
+});
+
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 0.05, actor_group_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_pelvis_root", context_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus",
+    morph_targets: [
+        {
+            iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#morph_respiratory_ribcage_expansion",
+            deltas: [
+                { vertex: 0, position_m: [0.00021, 0.0002, 0.0] },
+                { vertex: 1, position_m: [-0.00021, 0.0002, 0.0] }
+            ]
+        },
+        {
+            iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#morph_forage_graze_posture",
+            deltas: [
+                { vertex: 2, position_m: [0.0, -0.0004, 0.00036] },
+                { vertex: 3, position_m: [0.0, -0.0003, 0.0] }
+            ]
+        },
+        {
+            iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#morph_vocal_gular_call",
+            deltas: [
+                { vertex: 4, position_m: [0.0, 0.0002, 0.0002] }
+            ]
+        }
+    ]
+});
+
+let pheno_female = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.01, mass_kg: 0.05, rest_height_m: 0.005, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: -0.0001, initial_spring_velocity_m_s: 0.0
+});
+let pheno_male = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.01, mass_kg: 0.06, rest_height_m: 0.005, pivot_m: [0.0, 0.0, 0.0],
+    initial_spring_displacement_m: 0.000125, initial_spring_velocity_m_s: 0.0
+});
+
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus",
+    envelope: { length_m: [0.0001, 0.2], width_m: [0.0001, 0.2], height_m: [0.0001, 0.2], mass_kg: [1e-06, 0.1] },
+    frame_mass_kg: 0.0001,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 0.0001 },
+        { mesh: pheno_female.mesh, mass_kg: 8e-05 },
+        { mesh: pheno_male.mesh, mass_kg: 0.00012 }
+    ],
+    mode_count: 2,
+    affordances: [
+        { action_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#act_locomote_and_forage", anchor_joint_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_pelvis_root", capability_iri: "https://ecopunk.org/ontology/biosphere#TerrestrialOrArborealLocomotion", topic_iri: "https://ecopunk.org/topic/fauna_locomotion", category: "physical" },
+        { action_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#act_graze_or_perch", anchor_joint_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_cranium_jaw", capability_iri: "https://ecopunk.org/ontology/biosphere#TrophicGrazeOrPerch", topic_iri: "https://ecopunk.org/topic/herbivore_bite_impulse", category: "biological" },
+        { action_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#act_acoustic_vocalization", anchor_joint_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#joint_cervical_neck", capability_iri: "https://ecopunk.org/ontology/biosphere#BioacousticCall", topic_iri: "https://ecopunk.org/topic/fauna_vocalization", category: "sensing" }
+    ],
+    developmental_keyframes: [
+        { age_days: 1.0, stage: 0, crown_scale: 0.14, trunk_scale: 0.14, lai_multiplier: 0.10 },
+        { age_days: 60.0, stage: 1, crown_scale: 0.48, trunk_scale: 0.50, lai_multiplier: 0.55 },
+        { age_days: 730.0, stage: 2, crown_scale: 1.00, trunk_scale: 1.00, lai_multiplier: 1.00 },
+        { age_days: 3285.0, stage: 3, crown_scale: 0.96, trunk_scale: 0.98, lai_multiplier: 0.85 },
+        { age_days: 4000.0, stage: 4, crown_scale: 0.92, trunk_scale: 0.92, lai_multiplier: 0.05 }
+    ]
+});
+
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#gtop",
+    metric_regime: "Euclidean",
+    graphs: [
+        {
+            graph_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#foot_perch_and_foraging_sockets",
+            role: "SemanticOverlay",
+            morphology: "DirectedMultigraph",
+            anchors: [
+                { domain: "Vertex", cell_index: 0 },
+                { domain: "Vertex", cell_index: 1 },
+                { domain: "Vertex", cell_index: 2 }
+            ],
+            edges: []
+        }
+    ]
+});
+
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1400, max_error: 0.00015 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 450, max_error: 0.0004 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#lod2", topology: true, spatial_index: true });
+
+let substrate_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [-35.3, 149.09], base_elevation_m: 585.0, grid_side: 16, record_mode: "strata",
+    strokes: [{ op: "smooth", x: 8.0, y: 8.0, radius: 6.5, strength: 0.25, falloff: "gaussian" }]
+});
+
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-0.0042, -0.02, -0.0054], voxel_size: 0.005, grid_dims: [3, 3, 3], epoch_s: 1732060800.0,
+    sources: [
+        { position: [0.0, 0.0025, 0.0], e_amplitude: [28.0, 12.0, 18.0], wavelength_nm: 9800.0, phase: 0.0, stokes: [0.16, 0.0, 0.0] },
+        { position: [0.0, 0.0037, 0.0022], e_amplitude: [18.0, 8.0, 12.0], wavelength_nm: 9600.0, phase: 0.2, stokes: [0.12, 0.0, 0.0] }
+    ],
+    constitutive: { epsilon_r: 42.0, mu_r: 1.0, conductivity_s_per_m: 0.52, model: "metabolic_bioelectric_thermal_plume", label: "Iridomyrmex purpureus (Smith, 1858) metabolic & bioelectric EMF" }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "x", slice_index: 1, width: 256, height: 256, exposure: 0.25 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+
+let mut asset = { files: [
+    { key: "iridomyrmex-purpureus.10d", resource: eont_10d.container_10d },
+    { key: "iridomyrmex-purpureus-pbr.10d", resource: eont_10d.container_10d },
+    { key: "iridomyrmex-purpureus-skinned.10d", resource: skinned.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "iridomyrmex-purpureus-gtop.q42", resource: gtop_res.gtop },
+    { key: "iridomyrmex-purpureus-substrate.m64", resource: substrate_m64 },
+    { key: "iridomyrmex-purpureus-field.emf", resource: field_emf },
+    { key: "iridomyrmex-purpureus-call.qac", resource: fauna_call_qac },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "pelage-albedo.png", resource: surface_pbr_set.colour },
+    { key: "pelage-normal.png", resource: surface_pbr_set.normal },
+    { key: "pelage-orm.png", resource: surface_pbr_set.orm }
+] };

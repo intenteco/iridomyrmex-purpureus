@@ -1,0 +1,475 @@
+{
+  "slug": "iridomyrmex-purpureus",
+  "root_kind": "eco-intent",
+  "local_path": "C:\\github\\eco-intent\\iridomyrmex-purpureus",
+  "target_github_repo": "https://github.com/intenteco/iridomyrmex-purpureus",
+  "family_id": "fauna_species",
+  "batch_wave": "Wave 2 — IntentEco Fauna & Canopy Taxa Upgrade",
+  "involves_human_beings": false,
+  "domain_boundary_flag": false,
+  "git": {
+    "initialized": true,
+    "commits": 0,
+    "remote_url": "https://github.com/intenteco/iridomyrmex-purpureus.git",
+    "on_github_public": false,
+    "dirty_count": 10,
+    "dirty_sample": [
+      "?? .gitignore",
+      "?? .synth/",
+      "?? README.md",
+      "?? dist/",
+      "?? dossier/",
+      "?? manifest.q42.yaml",
+      "?? ontology/",
+      "?? previews/"
+    ]
+  },
+  "webizen_website_consumers": [],
+  "deliverables": {
+    "manifest_q42_yaml": true,
+    "n3_count": 2,
+    "shacl_count": 0,
+    "shex_count": 0,
+    "hmc_count": 1,
+    "hmc_details": [
+      {
+        "file": "iridomyrmex-purpureus.hmc",
+        "bytes": 4870193,
+        "mib": 4.64,
+        "exceeds_cf_25mib": false,
+        "valid_qbdl": true,
+        "entry_count": 20,
+        "version": 1,
+        "flags": 1,
+        "index_bytes": 8241,
+        "crc32c_hex": "0x360fe207"
+      }
+    ],
+    "d10_top_count": 3,
+    "d10_details": [
+      {
+        "file": "iridomyrmex-purpureus-pbr.10d",
+        "bytes": 233984,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 764,
+        "triangles": 1472,
+        "bbox_min": [
+          -0.0035,
+          0.0,
+          -0.0043
+        ],
+        "bbox_max": [
+          0.0035,
+          0.0046,
+          0.0065
+        ],
+        "bbox_extents_m": [
+          0.007,
+          0.0046,
+          0.0109
+        ],
+        "bbox_diagonal_m": 0.0137,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0,
+          0.0023,
+          0.0011,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "file": "iridomyrmex-purpureus-skinned.10d",
+        "bytes": 249600,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "MRP1_MORPH(0x0201)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL1",
+        "has_eont_17": false,
+        "eont_affordance_count": 0,
+        "has_proc_18": true,
+        "vertices": 764,
+        "triangles": 1472,
+        "bbox_min": [
+          -0.0035,
+          0.0,
+          -0.0043
+        ],
+        "bbox_max": [
+          0.0035,
+          0.0046,
+          0.0065
+        ],
+        "bbox_extents_m": [
+          0.007,
+          0.0046,
+          0.0109
+        ],
+        "bbox_diagonal_m": 0.0137,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0,
+          0.0023,
+          0.0011,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "file": "iridomyrmex-purpureus.10d",
+        "bytes": 233984,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 764,
+        "triangles": 1472,
+        "bbox_min": [
+          -0.0035,
+          0.0,
+          -0.0043
+        ],
+        "bbox_max": [
+          0.0035,
+          0.0046,
+          0.0065
+        ],
+        "bbox_extents_m": [
+          0.007,
+          0.0046,
+          0.0109
+        ],
+        "bbox_diagonal_m": 0.0137,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0,
+          0.0023,
+          0.0011,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      }
+    ],
+    "lod_count": 3,
+    "q42_files": [
+      "index.q42",
+      "iridomyrmex-purpureus-gtop.q42",
+      "taxon.q42"
+    ],
+    "m64_count": 1,
+    "emf_count": 1,
+    "qac_count": 1,
+    "actuation_vibe": true,
+    "claims_dossier": true,
+    "synth_verify_outputs_status": "fail"
+  },
+  "vibe_metrics": {
+    "primary_vibe": "iridomyrmex-purpureus.vibe",
+    "bytes": 30772,
+    "invoke_count": 43,
+    "distinct_morphisms": [
+      "hypermedia.acoustics.encode_aac",
+      "hypermedia.acoustics.filter_biquad",
+      "hypermedia.acoustics.mix_tracks",
+      "hypermedia.acoustics.synthesize_tone",
+      "hypermedia.electromagnetics.compile_emf",
+      "hypermedia.electromagnetics.render_spectral_slice",
+      "hypermedia.geodesy.compile_m64",
+      "hypermedia.kinetics.bind_skin_and_morphs",
+      "hypermedia.kinetics.compile_skl2_rig",
+      "hypermedia.kinetics.step_cartoon_kinetics",
+      "hypermedia.manifold.compile_10d_pbr",
+      "hypermedia.manifold.loft",
+      "hypermedia.manifold.simplify",
+      "hypermedia.manifold.sweep_assembly_profile",
+      "hypermedia.radiance.encode_rgba_png",
+      "hypermedia.surface.compile_bsdf_graph",
+      "hypermedia.surface.compute_mikktspace",
+      "hypermedia.surface.pack_pbr_set",
+      "hypermedia.surface.synthesize_maps",
+      "hypermedia.surface.unwrap_slim",
+      "qualia.manifold.compile_ssm1_and_eont_affordances",
+      "qualia.topology.harbour_gtop_geometry_graphs"
+    ]
+  },
+  "ontology_status": {
+    "has_strata_l0_l6": true,
+    "has_l6_quantum_physics": true,
+    "has_coordinates_10d": false,
+    "has_3_delivery_profiles": true,
+    "has_bom_components": false,
+    "has_ports": false,
+    "uses_owl": false,
+    "has_qudt": false,
+    "has_selfhood_agency": false,
+    "has_solid_exit_metadata": false,
+    "colab_high_ram_burst_candidate": true,
+    "recommended_lod_cloud_ontologies": [
+      {
+        "id": "bioportal-ncbitaxon",
+        "name": "NCBI organismal classification",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 4154130,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "bioportal-uberon",
+        "name": "Uber anatomy ontology",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 284209,
+        "human": true,
+        "colab_burst": false
+      },
+      {
+        "id": "bioportal-vt",
+        "name": "Vertebrate Trait Ontology",
+        "tier": "T3_BioPortalApiReady",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 47649,
+        "human": true,
+        "colab_burst": false
+      },
+      {
+        "id": "bioportal-envo",
+        "name": "Environment Ontology",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "partition_human_and_natural_to_shacl_retain_made_owl",
+        "triples": 26584,
+        "human": false,
+        "colab_burst": false
+      },
+      {
+        "id": "geonames-semantic-web",
+        "name": "GeoNames Semantic Web",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 93896732,
+        "human": false,
+        "colab_burst": true
+      }
+    ]
+  },
+  "semantic_spatial_and_boundary_schema": {
+    "has_gtop_in_10d": false,
+    "is_terrain_or_hydrology_substrate": false,
+    "role_summary": "Zoological Ethogram, Territory & Sensory Boundary Descriptor — governs habitat niche admissibility, flight-initiation zones, locomotion clearance, and effector contact.",
+    "boundary_and_spatial_contracts": [
+      "**3D Locomotion & Posture Clearance Envelope:** dynamic capsule/bounding volume per gait state (`idle`, `walk/hop/swim/fly`, `burrow/perch`) + min water depth / max slope / branch-diameter bounds.",
+      "**Concentric Behavioral Trigger Spheres (`RCC8` / `DirectSpaceState`):** `personal_space_m`, `alert_orientation_radius_m`, `flight_initiation_distance_m`, and acoustic call propagation range (`.qac`).",
+      "**Habitat & Substrate Niche Predicates (`encode_spatial_predicates_and_situated_place_time`):** permitted/preferred terrain `GTOP` zones (`riparian_buffer`, `eucalypt_canopy`, `native_tussock_grassland`, `aquatic_pool`) and road-corridor hazard avoidance.",
+      "**Anatomical Effector & Perch Sockets (`GTOP` 0-cells):** foot/talon ground-and-branch contact frames, jaw/beak/mandible forage point, and sensory sightline cone."
+    ],
+    "required_spatial_semantic_upgrade": "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting."
+  },
+  "responsive_ecology_botany_variants_and_foliage": {
+    "q42_interaction_vault": "dist/taxon.q42",
+    "has_responsive_n3_rules": true,
+    "responsive_environment_rules": [
+      "**Trophic Foraging & Host-Plant State Mutation (`N3Logic` in `taxon.q42`):** Query nearby `taxon.q42` vaults for diet-compatible `edible_biomass_g` / `nectar_ul` / `invertebrate_prey` -> navigate via `Funnel+ORCA` -> execute synchronized bite/dig/peck handshake mutating both animal metabolic reserves and target plant/soil `InstanceState64` (e.g., kangaroo grazing tussock grass, wombat digging `microseris-walteri` tubers, koala browsing eucalypt flush).",
+      "**Conspecific & Multi-Species Startle / Alarm Propagation:** Propagate `.qac` alarm vocalizations (raven/kookaburra calls, kangaroo foot-thump, meat-ant alarm trail) and footstep/headlamp stimuli across neighboring fauna `SLG-VM` contexts.",
+      "**Substrate & Foliage Physical Coupling:** Emit footstep/hop/burrow contact impulses onto grass (`walk-through parting`), water (`wading/platypus ripple`), and boughs (`avian landing dip`)."
+    ],
+    "bookmarks_pinned_count": 0,
+    "has_cached_ala_gbif_json": true,
+    "has_taxonomic_backbone_iris": true,
+    "has_austraits_ala_in_ontology": false,
+    "online_dataset_sources": [
+      "**Australian Faunal Directory (`AFD`) + ALA (`api.ala.org.au`) + GBIF (`api.gbif.org`):** Accepted taxon concept IRI, conservation status, IBRA occurrence envelope, and diel activity profile.",
+      "**Animal Trait & Trophic Datasets (`COMBINE` / `AVONET` / `AntWeb` + BioPortal `UBERON`, `VT`, `ENVO`):** Adult male/female body mass (`kg`), snout-vent / wingspan / tarsus dimensions (`m`), metabolic rate, diet guild (`canGrazeTaxon` host links), and locomotion speed bounds."
+    ],
+    "has_twin_family_variants": true,
+    "has_proc_section_18": true,
+    "uses_single_fixed_seed_bake": false,
+    "variant_and_cohort_specification": "Pack `TwinFamilyManifest` (`variant_matrix.rs`) inside `dist/iridomyrmex-purpureus.hmc` covering caste, sex & ontogeny: `(Neuter Worker minor/major, Female reproductive Queen/alate, Male alate drone) × (Juvenile larva/pupa, Adult active, Senescent)` + `SSM1` size variation.",
+    "foliage_and_terminal_branching_diagnosis": {
+      "applicable": false
+    },
+    "required_ecology_botany_foliage_upgrades": [
+      "**[Online Botany & Biodiversity Dataset Ingestion (`taxon.q42`)]** Harvest & compile authoritative quantitative traits, phenology, and taxonomy from online datasets (`AusTraits` CC-BY 4.0 measured leaf/height/root/wood/fire traits, `APNI/APC`, `ALA Biocache`, `GBIF`, `WFO`, `Plant Ontology` `PO`/`FLOPO`) into `ontology/taxon.n3` + `traits-provenance.n3` -> `dist/taxon.q42` (backbone IRIs present: `True`, bookmarks pinned: `0`, cached ALA/GBIF JSON: `True`)."
+    ]
+  },
+  "kinetics_triggers_macros_and_llm_prep": {
+    "current_skl_in_10d": true,
+    "current_eont_in_10d": true,
+    "current_mrp1_in_10d": true,
+    "actuation_vibe_status": "substantive_curves",
+    "actuation_vibe_bytes": 1672,
+    "has_canonical_event_hooks": false,
+    "rigging_specification": "Invertebrate sclerite & twist-limited SKL2 rig (`qualia.anatomy.synthesize_invertebrate_and_ergonomic_10d`): `head_prosoma`, `mandible_l/r`, `antenna_l/r` (3-segment sensory sweep), `mesosoma_thorax`, `metasoma_gaster`, and 6× 3-joint hexapod legs (`coxa`, `femur`, `tibia` alternating tripod IK via `solve_multibody_dca_ik`).",
+    "required_animation_clips": [
+      "idle_antennation_sense",
+      "tripod_gait_walk_run_absm",
+      "mandible_forage_carry",
+      "pheromone_trail_deposit",
+      "nest_defense_alarm"
+    ],
+    "required_triggers": [
+      "trigger.pheromone_gradient_detect (chemical `.emf`/scalar trail threshold -> orient along trail)",
+      "trigger.nest_mound_vibration (footstep/vehicle vibration within 3 m -> switch ethogram to `nest_defense_alarm`)",
+      "trigger.solar_surface_temp (`ground_temp_c` window -> regulate foraging activity rate)"
+    ],
+    "required_macros": [
+      "macro.forage_and_return_to_mound: follow trail -> grasp seed/item (`mandible_forage_carry`) -> Funnel+ORCA return -> deposit",
+      "macro.mound_patrol_alert: antennate perimeter -> emit alarm cue -> recruit nearby worker instances"
+    ],
+    "tiny_llm_preparation": {
+      "in_scope_now": "Preparation & deterministic interface sealing ONLY (tiny `.p64` model weights remain separate).",
+      "eont_section_17_required": true,
+      "ethogram_ai_tool_projection": "Invoke `qualia.twin.evaluate_ethogram_and_entity_affordance` with `export_ai_tools: true` so every `AffordanceBinaryRecord` (`action_id`, preconditions, state deltas, `animation_clip_id`) exports a deterministic tool/macro descriptor.",
+      "governed_decode_grammar": "Pin stable 64-bit `action_id` & `macro_id` symbols in `ontology/*.n3` so a future tiny `.p64` model (`infer.decode.governed_token_step`) selects only valid, grammar-constrained action/macro IDs — never raw joint floats.",
+      "compact_state_observation": "Expose `summarize_observation(instance_state_64)` in `source/actuation.vibe` emitting <= 16 named semantic slots (< 128 tokens) for tiny-LLM context windows.",
+      "shacl_deontic_firewall": "Gate every LLM-proposed trigger/macro through `shacl_credential_gate` + `deontic_govern` (`qualia-agency.shacl.ttl`) before `QualiaPortal` executes any `SKL2` motor or port mutation."
+    },
+    "required_behavior_upgrades": [
+      "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `substantive_curves`, `1672 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['idle_antennation_sense', 'tripod_gait_walk_run_absm', 'mandible_forage_carry']`.",
+      "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset."
+    ]
+  },
+  "required_updates": [
+    "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting.",
+    "**[Online Botany & Biodiversity Dataset Ingestion (`taxon.q42`)]** Harvest & compile authoritative quantitative traits, phenology, and taxonomy from online datasets (`AusTraits` CC-BY 4.0 measured leaf/height/root/wood/fire traits, `APNI/APC`, `ALA Biocache`, `GBIF`, `WFO`, `Plant Ontology` `PO`/`FLOPO`) into `ontology/taxon.n3` + `traits-provenance.n3` -> `dist/taxon.q42` (backbone IRIs present: `True`, bookmarks pinned: `0`, cached ALA/GBIF JSON: `True`).",
+    "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `substantive_curves`, `1672 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['idle_antennation_sense', 'tripod_gait_walk_run_absm', 'mandible_forage_carry']`.",
+    "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset.",
+    "**[10D Coordinates]** Add `coordinates_10d: [q, v, w, x, y, z, t, alpha, mu, sigma]` in `manifest.q42.yaml`.",
+    "**[Hierarchical Component/Organ BOM]** Populate `components:` (for `poiesis`) or `organs:`/`anatomical_parts:` (for `intenteco`) with distinct part DIDs (`REQ-MADE-001`).",
+    "**[Author SHACL Shapes (`shapes.shacl.ttl`)]** Add closed-world SHACL validation shapes (`ontology/shapes.shacl.ttl`) enforcing QUDT bounds, BOM/organ completeness, and deontic constraints.",
+    "**[QUDT Physical Quantities]** Annotate mass, dimensions, density, modulus, power, and flow rates with `http://qudt.org/schema/qudt/` units.",
+    "**[Create & Push GitHub Repo]** Create `https://github.com/intenteco/iridomyrmex-purpureus` and push clean `main` commit (currently `0` local commits, `10` uncommitted paths)."
+  ],
+  "desirable_updates": [
+    "**[ShEx ShapeMap (`shapes.shex`)]** Add Stage-1 ShEx shapes (`ontology/shapes.shex`) for BioPortal/LOD `owl:Thing` pruning and `@<LoadedHmcPayload> OR @<WireframeStub>` streaming validation.",
+    "**[W3C Solid Exit Strategy Metadata]** Add W3C Solid Pod export mappings (`solid:TypeIndex`, `acp:AccessControl`, lossless `.q42` <-> `.ttl`/`.nq` roundtrip provenance) aligned with `lod-cloud/solid_exit_exporter.py`.",
+    "**[193-Row Deliverable Dossier (`dossier/claims.json`)]** Populate/refresh pinned catalogue `2026-10-24.2` deliverable ledger (`model-completion-claims.md`)."
+  ]
+}

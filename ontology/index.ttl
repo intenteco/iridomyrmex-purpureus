@@ -1,0 +1,21 @@
+# Iridomyrmex purpureus — DCAT Distribution Manifest
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix qualia: <urn:qualia:taxon:> .
+@prefix member: <urn:qualia:member:iridomyrmex-purpureus:> .
+
+qualia:iridomyrmex_purpureus a dcat:Dataset ;
+    owl:sameAs <did:q42:taxon:iridomyrmex_purpureus> ;
+    dct:title "Iridomyrmex purpureus (Australian Meat Ant) Hypermedia Dataset"@en ;
+    dct:publisher <https://github.com/intenteco> ;
+    dcat:landingPage <https://github.com/intenteco/iridomyrmex-purpureus> ;
+    dcat:distribution member:hmc , member:manifold10d , member:pbr10d , member:substrateM64 , member:fieldEmf , member:taxonQ42 , member:indexQ42 .
+
+member:hmc a dcat:Distribution ; dcat:downloadURL <dist/iridomyrmex-purpureus.hmc> ; dct:format "application/vnd.qualia.hmc" .
+member:manifold10d a dcat:Distribution ; dcat:downloadURL <dist/iridomyrmex-purpureus.10d> ; dct:format "application/vnd.qualia.10d" .
+member:pbr10d a dcat:Distribution ; dcat:downloadURL <dist/iridomyrmex-purpureus-pbr.10d> ; dct:format "application/vnd.qualia.10d" .
+member:substrateM64 a dcat:Distribution ; dcat:downloadURL <dist/iridomyrmex-purpureus-substrate.m64> ; dct:format "application/vnd.qualia.m64" .
+member:fieldEmf a dcat:Distribution ; dcat:downloadURL <dist/iridomyrmex-purpureus-field.emf> ; dct:format "application/vnd.qualia.emf" .
+member:taxonQ42 a dcat:Distribution ; dcat:downloadURL <dist/taxon.q42> ; dct:format "application/vnd.qualia.q42" .
+member:indexQ42 a dcat:Distribution ; dcat:downloadURL <dist/index.q42> ; dct:format "application/vnd.qualia.q42" .

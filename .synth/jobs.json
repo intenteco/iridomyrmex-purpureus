@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-iridomyrmex-purpureus",
+      "kind": "compile",
+      "source": "source/iridomyrmex-purpureus.vibe",
+      "out": "dist/iridomyrmex-purpureus.hmc"
+    }
+  ]
+}

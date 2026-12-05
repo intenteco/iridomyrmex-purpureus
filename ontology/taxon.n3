@@ -1,0 +1,34 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/iridomyrmex-purpureus>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Iridomyrmex purpureus (Smith, 1858)" ;
+    dwc:vernacularName "Australian Meat Ant" ;
+    dwc:family "Formicidae" ;
+    dwc:order "Hymenoptera" ;
+    dwc:taxonConceptID <https://biodiversity.org.au/afd/taxa/7e4def79-80b0-4997-992f-5dd2fe770942> ;
+    ecopunk:gbifUsageKey "1326093"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "11845"^^xsd:integer ;
+    ecopunk:domesticationStatus "wild_indigenous" ;
+    ecopunk:adultHeightM "0.005"^^xsd:double ;
+    ecopunk:adultLengthM "0.009"^^xsd:double ;
+    ecopunk:adultMassKg "1.5e-05"^^xsd:double ;
+    ecopunk:coreBodyTempC "28.0"^^xsd:double ;
+    ecopunk:basalMetabolicRateW "0.0001"^^xsd:double ;
+    prov:wasDerivedFrom <https://biodiversity.org.au/afd/taxa/7e4def79-80b0-4997-992f-5dd2fe770942> .
+
+
+
+
+{
+    ?animal ecopunk:taxon <https://ecopunk.org/entity/taxa/iridomyrmex-purpureus> ;
+            ecopunk:grazesTarget ?plant .
+    ?plant ecopunk:taxon ?plantTaxon .
+    <https://ecopunk.org/entity/taxa/iridomyrmex-purpureus> ecopunk:canGrazeTaxon ?plantTaxon .
+} => {
+    ?animal ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/iridomyrmex-purpureus#morph_forage_graze_posture> .
+    ?plant ecopunk:receivesDefoliationImpulse "0.18"^^xsd:double .
+} .
